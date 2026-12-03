@@ -1,42 +1,81 @@
 {
-  "release": "2026-11-18-receipt-date",
-  "date": "2026-11-18",
-  "description": "同步新版原型、PRD 和研发迭代说明。采购合同导出的签收日期统一精确到日。",
+  "release": "2026-12-03-v2.8.21",
+  "date": "2026-12-03",
+  "description": "同步订单详情执行内容及两类导出的最新规则，PRD 和迭代说明用红字标明关键业务逻辑。",
   "files": [
     {
-      "file": "prototype-v2.8.16.html",
-      "source": "内控系统迭代原型_V2.8.16.html",
-      "sha256": "7be3bbcf5c6cf5ae7b823c226abd821ad6a9f87fb3a90c5f56fc46028e757f0c",
-      "size": 1594936
+      "file": "prototype-v2.8.21.html",
+      "source": "内控系统迭代原型_V2.8.21.html",
+      "sha256": "5a709b0cec3ac8eef2933a39481a6f711b170028c7157c0461fde67a8bfd97b1",
+      "size": 1638477
     },
     {
-      "file": "prd-v1.19.docx",
-      "source": "内控系统V2.8产品需求说明书_V1.19_标红版.docx",
-      "sha256": "09c5b91eeb27fbf88457cf55e94eca5d8773177782e8ed675e3d7326730fbb95",
-      "size": 6877233
+      "file": "prd-v1.22.docx",
+      "source": "内控系统V2.8产品需求说明书_V1.22_发布版.docx",
+      "sha256": "e1a0e50a4a963e5f9613585d7d3f4f86887d68586d5e0c0572363fe8da69ed50",
+      "size": 7120474
     },
     {
-      "file": "iteration-v1.19.docx",
-      "source": "内控系统V2.8研发迭代说明_V1.19_标红版.docx",
-      "sha256": "953c34ebad401967ac76bec63747874f4d06be26310bf0d28614ac1897786077",
-      "size": 6971436
+      "file": "iteration-v1.21.docx",
+      "source": "内控系统V2.8研发迭代说明_V1.21_发布版.docx",
+      "sha256": "c772ce40bbb3a5afdb8db9beab1e989971720601dc9a91ffc3d907344b7790a3",
+      "size": 7045919
     }
   ],
   "preview_checks": {
     "prd": {
-      "text_nodes": 3086,
-      "images": 54,
+      "text_nodes": 3148,
+      "images": 57,
       "tables": 49,
-      "red_text_runs": 297
+      "red_text_runs": 48
     },
     "iteration": {
-      "text_nodes": 391,
-      "images": 55,
+      "text_nodes": 414,
+      "images": 59,
       "tables": 0,
-      "red_text_runs": 25
+      "red_text_runs": 44
     }
   },
   "history": [
+    {
+      "release": "2026-11-18-receipt-date",
+      "date": "2026-11-18",
+      "description": "同步新版原型、PRD 和研发迭代说明。采购合同导出的签收日期统一精确到日。",
+      "files": [
+        {
+          "file": "prototype-v2.8.16.html",
+          "source": "内控系统迭代原型_V2.8.16.html",
+          "sha256": "7be3bbcf5c6cf5ae7b823c226abd821ad6a9f87fb3a90c5f56fc46028e757f0c",
+          "size": 1594936
+        },
+        {
+          "file": "prd-v1.19.docx",
+          "source": "内控系统V2.8产品需求说明书_V1.19_标红版.docx",
+          "sha256": "09c5b91eeb27fbf88457cf55e94eca5d8773177782e8ed675e3d7326730fbb95",
+          "size": 6877233
+        },
+        {
+          "file": "iteration-v1.19.docx",
+          "source": "内控系统V2.8研发迭代说明_V1.19_标红版.docx",
+          "sha256": "953c34ebad401967ac76bec63747874f4d06be26310bf0d28614ac1897786077",
+          "size": 6971436
+        }
+      ],
+      "preview_checks": {
+        "prd": {
+          "text_nodes": 3086,
+          "images": 54,
+          "tables": 49,
+          "red_text_runs": 297
+        },
+        "iteration": {
+          "text_nodes": 391,
+          "images": 55,
+          "tables": 0,
+          "red_text_runs": 25
+        }
+      }
+    },
     {
       "release": "2026-11-16-iteration-v1.17",
       "date": "2026-11-16",
